@@ -1,0 +1,20 @@
+[project]
+name = "ddpm-demo"
+version = "0.1.0"
+description = "Pretrained DDPM demonstration with CIFAR-10 generation, metrics, and report artifacts"
+requires-python = ">=3.11"
+dependencies = [
+    "accelerate>=1.12.0",
+    "diffusers>=0.36.0",
+    "huggingface-hub>=1.4.1",
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.2",
+    "pillow>=12.1.0",
+    "safetensors>=0.7.0",
+    "scipy>=1.17.0",
+    "torch>=2.10.0",
+    "torch-fidelity>=0.3.0",
+    "torchmetrics>=1.8.2",
+    "torchvision>=0.25.0",
+    "tqdm>=4.67.3",
+]
